@@ -33,7 +33,54 @@ ls "src"
 _this should work___
 
 ls "    src   "
-_this not_
+_this evaluates not_
 
 ls "-l -a"
-_this not_
+_this evaluates not_
+
+echo "cat lol.c | cat > lol.c"
+
+## single Quotes
+ls 'src'
+_this should work___
+
+ls ''
+_this evaluates not_
+
+echo '$USER > huhu'
+_this evaluates not_
+
+echo '$USER > huhu | nothing | wc'
+_this evaluates not_
+
+echo '$USER'
+_this evaluates not_
+
+## env
+env
+
+## export
+unset TERM
+clear
+TERM=xterm-256color
+export TERM
+clear
+
+## unset
+see above
+
+## cd
+cd src/vars
+cd ..
+cd ../..
+pwd
+cd minishell
+cd .
+
+## pwd
+pwd
+cd ..
+pwd
+cd minishell
+pwd
+
