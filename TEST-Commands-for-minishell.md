@@ -1,3 +1,4 @@
+echo $USER      '$USER'      '   $USER   '   "'$USER'"   "$USER"
 
 ## Simple Command
 ls
